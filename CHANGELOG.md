@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.6.3](https://github.com/michaelw/ext-authz-token-exchange/compare/v0.6.2...v0.6.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update kubernetes monorepo to v0.37.3 ([007f4c0](https://github.com/michaelw/ext-authz-token-exchange/commit/007f4c0fe0f864f297e24f1899d1450f59be5f80))
+* **deps:** update module github.com/coreos/go-oidc/v3 to v3.22.0 ([7f1d94a](https://github.com/michaelw/ext-authz-token-exchange/commit/7f1d94ad7a6da08964d3b2ef2cc4161d5bac09e1))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.35.0 ([9babda5](https://github.com/michaelw/ext-authz-token-exchange/commit/9babda5d2e0eca7978bdbea412bce372272ed081))
+* **deps:** update opentelemetry-go monorepo to v1.48.0 ([6f2ce10](https://github.com/michaelw/ext-authz-token-exchange/commit/6f2ce10759f10a53b0b7b947ca6daf1c945a21f0))
+
 ## [0.6.2](https://github.com/michaelw/ext-authz-token-exchange/compare/v0.6.1...v0.6.2) (2026-11-04)
 
 
