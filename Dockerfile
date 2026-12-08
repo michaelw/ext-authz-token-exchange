@@ -121,8 +121,8 @@ ARG TARGETARCH
 USER root
 ENV HELM_PLUGINS=/opt/smoke-helm/plugins
 ENV HELM_DATA_HOME=/opt/smoke-helm
-COPY --from=docker:29.5.2-cli /usr/local/bin/docker /usr/local/bin/docker
-COPY --from=docker:29.5.2-cli /usr/local/libexec/docker/cli-plugins/docker-buildx /usr/local/lib/docker/cli-plugins/docker-buildx
+COPY --from=docker:29.10.1-cli /usr/local/bin/docker /usr/local/bin/docker
+COPY --from=docker:29.10.1-cli /usr/local/libexec/docker/cli-plugins/docker-buildx /usr/local/lib/docker/cli-plugins/docker-buildx
 RUN apt-get update && apt-get install -y --no-install-recommends iproute2 make openssl netcat-openbsd \
     && rm -rf /var/lib/apt/lists/* \
     && curl -fsSL "https://kind.sigs.k8s.io/dl/v0.29.0/kind-linux-${TARGETARCH}" -o /usr/local/bin/kind \
