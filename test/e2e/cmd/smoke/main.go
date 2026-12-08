@@ -442,13 +442,10 @@ func prepareSmokeInfrastructure(ctx context.Context, env []string, tempDir strin
 	if err := runStep(ctx, env, "git", "clone", "--depth", "1", "https://github.com/michaelw/devspace-starter-pack.git", source); err != nil {
 		return "", err
 	}
-	if err := runStep(ctx, env, "git", "-C", source, "fetch", "--depth", "1", "origin", "7f8174a46185be7faa7fe88f4440e4f84ecfa6e0"); err != nil {
+	if err := runStep(ctx, env, "git", "-C", source, "fetch", "--depth", "1", "origin", "2d0d3a8ba6774856d2113e4f2637384d3e48e829"); err != nil {
 		return "", err
 	}
 	if err := runStep(ctx, env, "git", "-C", source, "checkout", "--detach", "FETCH_HEAD"); err != nil {
-		return "", err
-	}
-	if err := useCurrentIstioChartRepository(source); err != nil {
 		return "", err
 	}
 	if err := runStep(ctx, env, "yq", "-i", `(.hooks[] | select(.name == "docker-mac-net-connect-hook")).disabled = true`, filepath.Join(source, "devspace.yaml")); err != nil {
@@ -465,20 +462,6 @@ func prepareSmokeInfrastructure(ctx context.Context, env []string, tempDir strin
 		return "", err
 	}
 	return source, nil
-}
-
-func useCurrentIstioChartRepository(source string) error {
-	path := filepath.Join(source, "devspace.yaml")
-	data, err := os.ReadFile(path)
-	if err != nil {
-		return err
-	}
-	old := "https://istio-release.storage.googleapis.com/charts"
-	if !strings.Contains(string(data), old) {
-		return fmt.Errorf("Istio chart repository was not found in %s", path)
-	}
-	updated := strings.ReplaceAll(string(data), old, "https://blob.istio.io/istio-release/charts")
-	return os.WriteFile(path, []byte(updated), 0o600)
 }
 
 func startGatewayPortForward(ctx context.Context, env []string) (string, func(), error) {
