@@ -1,5 +1,15 @@
 # Compatibility Notes
 
+## OpenTelemetry Contrib 0.73.0
+
+- Update trace filters for the token endpoint client span from `HTTP POST` to
+  `POST`. The trace ID and parent relationship are unchanged.
+- Update gRPC span and metric filters from `rpc.response.status_code` to
+  `rpc.status_code`. gRPC duration histograms also use new bucket boundaries.
+- To retain `http.client.request.body.size`, include it in
+  `OTEL_GO_X_HTTP_METRICS_OPTIN`. To retain `url.scheme` on HTTP client metrics,
+  include it in `OTEL_GO_X_HTTP_METRIC_ATTRIBUTES_OPTIN`.
+
 ## 0.7.0 Authentication Challenge Limits
 
 All adapters preserve accepted `WWW-Authenticate` field values in order, including

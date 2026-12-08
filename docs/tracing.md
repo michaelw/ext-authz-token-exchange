@@ -171,13 +171,15 @@ search for this trace ID:
 
 Open the matching trace. With the local DevSpace defaults, the trace should
 show two services, depth three, and three application spans:
-`ext_authz Check`, its child `HTTP POST`, and the fake issuer's child
+`ext_authz Check`, its child `POST`, and the fake issuer's child
 `fake_token_endpoint token` span. With mesh tracing enabled, it can also include
 gateway and resource-server proxy spans in the same trace.
 
+The screenshots show the older `HTTP POST` label for the same client span.
+
 ![Jaeger token exchange trace](images/jaeger-token-exchange-trace.png)
 
-Open the `HTTP POST` span to verify the plugin's token endpoint client request.
+Open the `POST` span to verify the plugin's token endpoint client request.
 It should be a descendant of `ext_authz Check`, not a separate root trace, and
 its tags should show `span.kind=client`, `http.request.method=POST`, and the
 fake token endpoint service address.
@@ -185,7 +187,7 @@ fake token endpoint service address.
 ![Jaeger token endpoint span](images/jaeger-token-endpoint-span.png)
 
 Open the `fake_token_endpoint token` span to verify the issuer's application
-server span. It should be a child of the plugin's `HTTP POST` span and should
+server span. It should be a child of the plugin's `POST` span and should
 show `span.kind=server`, `http.response.status_code=200`, and
 `deployment.environment=local` in the process tags.
 
