@@ -69,7 +69,10 @@ backend records only synthetic test requests in memory and exposes them to
 the e2e assertions.
 
 The `with-keycloak` profile deploys Keycloak as a separate Helm release rather
-than making the e2e chart an umbrella chart. The Keycloak release owns the realm
+than making the e2e chart an umbrella chart. Use the chart's default image:
+[Keycloak 26.8.2](https://github.com/keycloak/keycloak/releases/tag/26.8.2)
+removes the bundled Brotli4j decoder affected by CVE-2026-111497.
+The Keycloak release owns the realm
 import and creates the plugin OAuth client Secret in the plugin namespace. The
 plugin chart consumes that Secret through `oauth.existingSecret`, so the
 Keycloak client ID and secret are not embedded directly in plugin environment
