@@ -3,6 +3,14 @@
 ## [0.7.0](https://github.com/michaelw/ext-authz-token-exchange/compare/v0.6.2...v0.7.0) (2026-12-09)
 
 
+### Upgrade Notes
+
+* **JSON logging is now the default.** Set `TOKEN_EXCHANGE_LOG_FORMAT=text` to keep the previous Envoy text format. Review log collectors and alerts: request locations and raw errors are now redacted, and decision events can increase log volume.
+* Invalid or oversized `WWW-Authenticate` values now fail closed. Valid values retain their order and content.
+* OpenTelemetry token endpoint spans are named `POST` instead of `HTTP POST`. Review gRPC status filters and HTTP metric opt-ins before upgrading dashboards.
+
+See the [0.7.0 migration guide](https://github.com/michaelw/ext-authz-token-exchange/blob/v0.7.0/docs/release-0.7.0.md) and [compatibility notes](https://github.com/michaelw/ext-authz-token-exchange/blob/v0.7.0/COMPATIBILITY.md) for details.
+
 ### Features
 
 * **apigee:** add managed gateway integration and operating workflows ([71899ab](https://github.com/michaelw/ext-authz-token-exchange/commit/71899ab4de74db0436a3c8183d17d3a689467fdd))
