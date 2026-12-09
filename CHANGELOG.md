@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.7.0](https://github.com/michaelw/ext-authz-token-exchange/compare/v0.6.2...v0.7.0) (2026-12-09)
+
+
+### Features
+
+* **apigee:** add managed gateway integration and operating workflows ([71899ab](https://github.com/michaelw/ext-authz-token-exchange/commit/71899ab4de74db0436a3c8183d17d3a689467fdd))
+
+
+### Bug Fixes
+
+* **apigee:** isolate trust anchors and verify live trace continuity ([7d3c24d](https://github.com/michaelw/ext-authz-token-exchange/commit/7d3c24db6e0fc3b5c644e9b0f38d9c0b0433103d))
+* **ci:** use starter-pack with the current Istio chart repository ([759156e](https://github.com/michaelw/ext-authz-token-exchange/commit/759156e3b243b190a64303792d240ce2d8d97b47))
+* **ci:** use the supported Istio chart repository for all smoke tests ([8838c3b](https://github.com/michaelw/ext-authz-token-exchange/commit/8838c3bf03a47112108f79128ec70f6c3cfbc1f0))
+* **deps:** reconcile compatible Go dependency updates ([7f07cf4](https://github.com/michaelw/ext-authz-token-exchange/commit/7f07cf414573a2e214ccfd6bdf1e90426da4a123))
+* **deps:** update kubernetes monorepo to v0.37.3 ([007f4c0](https://github.com/michaelw/ext-authz-token-exchange/commit/007f4c0fe0f864f297e24f1899d1450f59be5f80))
+* **deps:** update module github.com/coreos/go-oidc/v3 to v3.22.0 ([7f1d94a](https://github.com/michaelw/ext-authz-token-exchange/commit/7f1d94ad7a6da08964d3b2ef2cc4161d5bac09e1))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.35.0 ([9babda5](https://github.com/michaelw/ext-authz-token-exchange/commit/9babda5d2e0eca7978bdbea412bce372272ed081))
+* **deps:** update opentelemetry-go monorepo to v1.48.0 ([6f2ce10](https://github.com/michaelw/ext-authz-token-exchange/commit/6f2ce10759f10a53b0b7b947ca6daf1c945a21f0))
+* **deps:** update opentelemetry-go-contrib monorepo to v0.73.0 ([08da249](https://github.com/michaelw/ext-authz-token-exchange/commit/08da249574b9aa2b23fadaaca83778c26110e9e2))
+* **development:** preserve smoke isolation and staged TLS readiness ([071c4e3](https://github.com/michaelw/ext-authz-token-exchange/commit/071c4e3285bc6422641da346dcb8e75566b05934))
+* **test:** upgrade Keycloak to remove vulnerable Brotli4j ([da5d8f1](https://github.com/michaelw/ext-authz-token-exchange/commit/da5d8f14341df99d3290f446f5f41ba9e8fefa52))
+* **tracing:** select gateway parents before starting RPC spans ([74201f5](https://github.com/michaelw/ext-authz-token-exchange/commit/74201f5ec716cc52b6f635109daa3af0e9d9c01a))
+* **workflows:** reuse active tooling and preserve local gateway discovery ([c2656cc](https://github.com/michaelw/ext-authz-token-exchange/commit/c2656cca7d8c2c2a60fb4e47b5567a6b9ac2a1b6))
+
 ## [0.6.2](https://github.com/michaelw/ext-authz-token-exchange/compare/v0.6.1...v0.6.2) (2026-11-04)
 
 
