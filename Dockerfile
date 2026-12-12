@@ -6,7 +6,7 @@ ARG USER=devuser
 ARG USER_ID=1000
 ARG GROUP_ID=1000
 
-FROM hashicorp/terraform:1.15.5 AS terraform-tool
+FROM hashicorp/terraform:1.17.3 AS terraform-tool
 
 # Base stage
 FROM golang:1.27.5-bookworm AS base
