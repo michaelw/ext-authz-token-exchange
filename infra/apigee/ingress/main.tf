@@ -1,7 +1,7 @@
 terraform {
   required_version = ">= 1.6.0"
   required_providers {
-    google = { source = "hashicorp/google", version = "8.10.0" }
+    google = { source = "hashicorp/google", version = "8.12.0" }
   }
 }
 
