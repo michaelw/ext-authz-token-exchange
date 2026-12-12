@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.7.1](https://github.com/michaelw/ext-authz-token-exchange/compare/v0.7.0...v0.7.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update kubernetes monorepo to v0.37.4 ([d8c29d2](https://github.com/michaelw/ext-authz-token-exchange/commit/d8c29d28773c0f3381e7e833e7542d88e8e767ab))
+* **deps:** update module google.golang.org/grpc to v1.85.1 ([86913de](https://github.com/michaelw/ext-authz-token-exchange/commit/86913de188f0d436c16aed81b1b9dbaf59ccf1c5))
+* **deps:** update module google.golang.org/grpc to v1.86.0 ([3c4bb2c](https://github.com/michaelw/ext-authz-token-exchange/commit/3c4bb2c5c0054b09570c8e7b2b8efb31afae42f9))
+
 ## [0.7.0](https://github.com/michaelw/ext-authz-token-exchange/compare/v0.6.2...v0.7.0) (2026-12-09)
 
 
