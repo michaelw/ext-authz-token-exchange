@@ -1,10 +1,10 @@
 module github.com/michaelw/ext-authz-token-exchange
 
-go 1.26.7
+go 1.26.11
 
 require (
 	github.com/coreos/go-oidc/v3 v3.22.0
-	github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261014170222-9c4befd3c419
+	github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261212014253-3d579a1d6913
 	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/onsi/ginkgo/v2 v2.36.0
 	github.com/onsi/gomega v1.45.0
